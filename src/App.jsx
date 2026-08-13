@@ -1,19 +1,31 @@
 export default function App() {
   return (
-    <div className="min-h-screen flex justify-center bg-blue-950">
-      <div className="p-6 gap-y-6 flex flex-col justify-start w-[80%] lg:w-[70%]">
-        <h1 className="w-full p-6 bg-amber-100 font-extrabold">
-          React App Starter
-        </h1>
-        <section className="w-full p-5 bg-amber-100 flex">
-          <ul className="list-inside list-disc flex-1">
-            <span className="font-semibold">Tech Stack:</span>
-            <li>Vite</li>
-            <li>React</li>
-            <li>JavaScript</li>
-            <li>Tailwind</li>
-          </ul>
-        </section>
+    <div className="min-h-screen flex items-center justify-center px-5">
+      <div className="bg-white border border-line rounded-2xl shadow-sm p-8 max-w-sm w-full text-center">
+        <div className="w-20 h-20 rounded-full bg-moss/20 mx-auto mb-4 flex items-center justify-center text-3xl">
+          🎓
+        </div>
+
+        <h1 className="font-heading font-semibold text-xl">ชื่อของฉัน</h1>
+        <p className="text-ink/60 text-sm mt-1">นักเรียนที่กำลังฝึกทำเว็บด้วย React</p>
+
+        <div className="flex flex-wrap justify-center gap-2 mt-4">
+          {["React", "Tailwind CSS", "JavaScript"].map((skill) => (
+            <span
+              key={skill}
+              className="text-xs font-medium bg-moss/10 text-moss px-3 py-1 rounded-full"
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
+
+        <a
+          href="mailto:example@email.com"
+          className="inline-block mt-6 font-heading font-medium text-sm bg-ink text-base px-5 py-2.5 rounded-full hover:bg-moss transition-colors"
+        >
+          ติดต่อฉัน
+        </a>
       </div>
     </div>
   );
