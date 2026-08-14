@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #EFEAFB;
+  --color-ink: #14231C;
+  --color-moss: #4C7A5E;
+  --color-peach: #E8B4A0;
+  --color-line: #D8DCD8;
+
+  --font-heading: "Google Sans", sans-serif;
+  --font-body: "Google Sans", sans-serif;
+}
+
+body {
+  @apply bg-cream text-ink font-body;
+}
